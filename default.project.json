@@ -4,6 +4,12 @@
     "$className": "DataModel",
 
     "ReplicatedStorage": {
+      "GameConfig": {
+        "$path": "src/shared/GameConfig"
+      },
+      "Simulation": {
+        "$path": "src/shared/Simulation"
+      },
       "Shared": {
         "$path": "src/shared"
       }
