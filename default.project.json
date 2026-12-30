@@ -4,6 +4,20 @@
     "$className": "DataModel",
 
     "ReplicatedStorage": {
+      "GameConfig": {
+        "$path": "src/shared/GameConfig"
+      },
+      "Simulation": {
+        "$path": "src/shared/Simulation"
+      },
+      "ClientBuilders": {
+        "$path": "src/client/InventoryUI"
+      },
+
+      "InventoryRemotesConfig": {
+        "$path": "src/shared/Inventory"
+      },
+
       "Shared": {
         "$path": "src/shared"
       }
