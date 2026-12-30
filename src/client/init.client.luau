@@ -1,16 +1,17 @@
 --!strict
 -- StarterPlayerScripts/Client/init.client.luau (LocalScript)
--- Client bootstrap for Phase 1: starts the shared Server Authority simulation
--- and creates the per-character animation manager.
+-- Client bootstrap: simulation, character animation manager and Inventory UI.
 
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Simulation = require(ReplicatedStorage.Simulation)
 local CharacterAnimator = require(script.Parent.Client.CharacterAnimator)
+local InventoryUI = require(script.Parent.Client.InventoryUI)
 
 local localPlayer = Players.LocalPlayer
 local activeManager = nil
+local inventoryUI = InventoryUI.new(localPlayer:WaitForChild("PlayerGui"))
 
 local function attachCharacter(character: Model?)
 	if character == nil then return end
